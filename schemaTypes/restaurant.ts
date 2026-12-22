@@ -333,19 +333,5 @@ export const restaurant = defineType({
         layout: "radio",
       },
     }),
-    defineField({
-      name: "lightDarkPreference",
-      title: "Light / Dark Preference",
-      type: "string",
-      group: "branding",
-      options: {
-        list: [
-          { title: "Light", value: "light" },
-          { title: "Dark", value: "dark" },
-        ],
-        layout: "radio",
-      },
-      initialValue: "light",
-    }),
   ],
 });
