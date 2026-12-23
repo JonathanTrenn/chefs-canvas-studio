@@ -83,15 +83,7 @@ export default defineType({
       initialValue: false,
       description: 'Only published dishes are visible on the site.',
     }),
-    defineField({
-      name: 'isFeatured',
-      title: 'Featured Dish',
-      type: 'boolean',
-      group: 'essentials',
-      initialValue: false,
-      description: 'Toggle on to display this dish on the menu as a clickable link with a "Featured Dish" badge. Leave off for stub dishes that fill out the menu without their own page.',
-    }),
-    defineField({
+     defineField({
       name: 'isFeatured',
       title: 'Featured Dish',
       type: 'boolean',
