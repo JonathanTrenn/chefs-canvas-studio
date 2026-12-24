@@ -43,6 +43,14 @@ export const restaurant = defineType({
       rows: 3,
       description: "1–2 sentences describing the restaurant. Feeds schema description.",
     }),
+        defineField({
+      name: "isSample",
+      title: "Chef's Canvas Sample",
+      type: "boolean",
+      group: "essentials",
+      initialValue: false,
+      description: "Toggle ON for demo/sample restaurants. Displays a Chef's Canvas Sample label on menu and dish pages. Real client restaurants should leave this OFF.",
+    }),
     defineField({
       name: "cuisineType",
       title: "Cuisine Type",
